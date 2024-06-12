@@ -98,7 +98,49 @@ This type of landform will pick random tiles on the map. Enable the `Use Exact S
 
 ## Prefab Type
 
+After generating the map, the asset will render it. This section lets you configure how the asset should pick and use your prefabs.
 
+### Prefab Type Constant
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/456b419e-398c-45af-b5c6-d8114917a000)
 
+The tiles belonging to this landform will be rendered as the prefab specified in the `Constant` field. You can chose to randomize the orientation for every tiles or not using the `Rotation` dropdown.
 
+### Prefab Type Random
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/1c121561-f4c2-4bcb-aba9-6afc6ab82e97)
 
+Using an array of prefabs, Hexamap 2 will pick one a random when drawing the tiles belonging to this landform.
+
+Tip : you can weight your prefab by specifying them multiple times. Example : 
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/88f154e7-6d4f-433d-9576-ae5268860977)
+
+In this case, the "01" prefab is specified 3 times, it will (statistically) appear more often than "02" and "03" combined.
+
+### Prefab Type Neighbour Aware
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/8ce1296d-25a2-4abb-ae74-5b4eb67d8be9)
+
+This is similar to the built-in Unity 2D tilemap system that let you specify a sprite for a tile based on its neighbours. 
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/b7e6d4a9-d067-4132-b855-30a61a58b360)
+
+In the image above, the specified prefab will be used only if it has a tile of the same type at the North and at the South. The rotation is done automatically by the asset so this prefab will also be used if it is North-West and South-East for example. 
+
+The code "100100" represents the rule. Each digit is the type of a neighbour starting from North and going clockwise. For example in this case :
+* 1 - North - Same type
+* 0 - North-East - Not this type
+* 0 - South-East - Not this type
+* 1 - South - Same type
+* 0 - South-West - Not this type
+* 0 - North-West - Not this type
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/5fb9a04a-a31d-416a-84c1-7fda53ea953c)
+
+Tip 1:
+You can specify multiple prefabs, the asset will pick one of them randomly. 
+Example : 
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/c80fb9f6-f7dd-4555-aec4-d81e7a4d708e)
+
+Enabling the checkbox `None as this` will let the asset considers the absence of a neighbour (border of the map) as if it was a neighbour of the same type. There is a demo available to quickly understand what it does.
+
+The `Guess` button will be greyed out until you specify a prefab anywhere below. Then by clicking it, you can let Hexamap 2 try to guess what prefab goes where. For this to work, all your prefabs for this landform should be in the same directory and their names must contain the rule (like `100100`). If multiple prefabs match a rule, all of them will be added.
