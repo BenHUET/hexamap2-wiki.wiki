@@ -91,6 +91,8 @@ This landform uses the A* algorithm to connect landforms together. Useful for ri
 
 The `Random weight` field let you input a value between `0` and `20` basically letting you decide the "efficiency" of the A* algorithm. At `0`, A* will give you the shortest path (good for roads) and at `20` the path will be far less straight but look more natural (good for rivers).
 
+Be careful with this type of landform, even more if you target mobile, this can easily increase map generation time.
+
 ### Landform Type Random Points
 ![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/e64409ed-68fc-4774-a598-645ae57150e1)
 
@@ -144,3 +146,30 @@ Example :
 Enabling the checkbox `None as this` will let the asset considers the absence of a neighbour (border of the map) as if it was a neighbour of the same type. There is a demo available to quickly understand what it does.
 
 The `Guess` button will be greyed out until you specify a prefab anywhere below. Then by clicking it, you can let Hexamap 2 try to guess what prefab goes where. For this to work, all your prefabs for this landform should be in the same directory and their names must contain the rule (like `100100`). If multiple prefabs match a rule, all of them will be added.
+
+# Post Processing
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/900b85e0-4fc7-4e8c-9287-bdb219b5cecf)
+
+Post processors are small scripts, run after the map has been generated, made to refine the map. All of them are covered by a demo visually showing what they do.
+
+## Post Processing Fill
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/ee4d4989-b3f8-4717-8a4b-194e31bdf7ac)
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/aee99240-f85d-4080-9bf4-4cba193b5feb)
+
+## Post Processing Remove
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/77728f67-06cd-4f38-a45b-0cf5d482efea)
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/242d2c4f-bb0f-43b6-855a-dd4190dddf83)
+
+## Post Processing Merge
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/f6cc0a02-8780-44f1-8afe-3113a6136e4b)
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/4b4bcaf3-1778-42e3-95d8-7c1e45f32d61)
+
+## Post Processing Contiguous Landform
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/eb8dadcb-b1ae-4a31-aa35-73ba1d1bfe35)
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/c7de9fe1-cf2a-4d35-9139-bda4b60532c8)
+
+
+
+
+
+
