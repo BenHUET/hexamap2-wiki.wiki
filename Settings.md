@@ -68,9 +68,37 @@ Please check the main demo scene to get an example of the landforms' order.
 This field is useful for you to make it easier to navigate but the name will also be used elsewhere in the inspector so I recommend you give each landforms a distinctive name.
 
 ## Landform Type
+### Landform Type Uniform
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/604edb18-c3b1-4acf-88f7-405d45db07be)
+
+This type of landform will fill the whole map.
+
 ### Landform Type Noise
 ![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/4f2a0a10-3e91-4452-9f6c-2ec23dfc0a6c)
 
-Generate a landform based on a noise group. Tip : you can reuse noise groups to "stack" landforms.
+Generate a landform based on a noise group. 
+
+Tip : you can reuse noise groups to "stack" landforms. For example if you want to have high peaks surrounded by mountains, you can generate something like : 
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/233b0759-e215-4226-83ad-82ddd884c869)
+
+Both landforms are using the same noise group, the mountains are slightly bigger than the peaks and peaks, as it is generated later, will override some of the mountains.
+
+### Landform Type Pathfinder
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/44282e3c-fd80-4b5e-b5c9-0c62be3d0b8c)
+
+This landform uses the A* algorithm to connect landforms together. Useful for rivers or roads for example. Enabling the `Connect Everything` checkbox ensures every landforms you are trying to connect are connected (unless obstacles).
+
+The `Random weight` field let you input a value between `0` and `20` basically letting you decide the "efficiency" of the A* algorithm. At `0`, A* will give you the shortest path (good for roads) and at `20` the path will be far less straight but look more natural (good for rivers).
+
+### Landform Type Random Points
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/e64409ed-68fc-4774-a598-645ae57150e1)
+
+This type of landform will pick random tiles on the map. Enable the `Use Exact Size` checkbox if you need to precisely control how many you want.
+
+## Prefab Type
+
+
+
 
 
