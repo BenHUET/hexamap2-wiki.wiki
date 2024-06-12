@@ -47,3 +47,30 @@ Supported noise types :
 * Cubic (+ fractal)
 
 Enable the `Show Preview` checkbox to preview the resulting noise. This preview is only to give you a quick reference, it won't exactly be the same noise once the map is generated.
+
+# Biomes
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/7f565578-093f-4486-b710-1d086a46f60a)
+
+The `Min. tile count` let you specify the minimum number of tiles you want for a biome. The generated biome will probably be a bit bigger as Hexamap 2 has to make it fit into the map shape.
+
+# Landforms
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/2560850c-6f90-4747-bc8d-db38c4f2e436)
+
+This section let you configure the landforms of a biome. Note that landforms are generated sequentially from top to bottom and will override each other. For example, if your last landform is of type "Uniform", this is the only thing you will get as a result. 
+
+Order is also important for some type of landforms like "Pathfinder". In this case, this landform will be generated **before** the bushes one and so you can't select it.
+
+Please check the main demo scene to get an example of the landforms' order.
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/e60c373e-61d5-4fa7-9f4e-e25b63ecadbe)
+
+## Landform Name
+This field is useful for you to make it easier to navigate but the name will also be used elsewhere in the inspector so I recommend you give each landforms a distinctive name.
+
+## Landform Type
+### Landform Type Noise
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/4f2a0a10-3e91-4452-9f6c-2ec23dfc0a6c)
+
+Generate a landform based on a noise group. Tip : you can reuse noise groups to "stack" landforms.
+
+
