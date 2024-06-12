@@ -20,8 +20,19 @@ In this case, the `Tile Bounds` field must be provided with a prefab representin
 
 ![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/aeb0fb32-f794-4df4-983f-cb6faaf996d5)
 
+# Tile Padding
+The padding in between prefabs in space. From `0` to 1, `0` meaning no padding and `1` meaning the size of a tile. See following example where on the left padding is `0` and on the right, padding is `0.2` : 
 
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/c1012234-d08d-4a93-a4ec-e88878ea38aa)
 
+# Map Shape
+Let the asset pick a random map shape every time a new map is generated or specified a fixed one yourself from :
+* Circle (not great for small maps as drawing circles with hexagons is tricky)
+* Hexagonal
+* Square
+* Random (might contains holes)
+
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/b84df01b-4187-4c9b-a909-753ed2889c78)
 
 
 
