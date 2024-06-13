@@ -147,6 +147,8 @@ Enabling the checkbox `None as this` will let the asset considers the absence of
 
 The `Guess` button will be greyed out until you specify a prefab anywhere below. Then by clicking it, you can let Hexamap 2 try to guess what prefab goes where. For this to work, all your prefabs for this landform should be in the same directory and their names must contain the rule (like `100100`). If multiple prefabs match a rule, all of them will be added.
 
+![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/165c2b79-de06-49c4-8b52-9f9d0718c8eb)
+
 # Post Processing
 ![image](https://github.com/BenHUET/hexamap2-wiki/assets/5278648/900b85e0-4fc7-4e8c-9287-bdb219b5cecf)
 
